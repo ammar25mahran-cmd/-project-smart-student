@@ -26,7 +26,7 @@ class StudentService:
         self.inference_engine = inference_engine
         self.student = current_student or StudentProfile(
             student_id="STD-202301",
-            name="Zeyad",
+            name="Ammar",
             passed_courses=["MA112", "BC111", "MA113", "HU111", "MA114", "MA115", "MA116"],
             cgpa=3.4,
             completed_semesters=1,

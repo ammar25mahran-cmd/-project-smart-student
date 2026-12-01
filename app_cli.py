@@ -29,7 +29,6 @@ def print_banner():
     print("=" * 72)
     print("       🎓 SMART STUDENT GUIDE - دليل الطالب الذكي 🎓")
     print("    كلية الذكاء الاصطناعي - جامعة كفر الشيخ (برنامج عام 2023)")
-    print("                   ❤️  فريق العمل: قصة عشق  ❤️")
     print("=" * 72)
 
 
@@ -46,7 +45,7 @@ class SmartStudentApp:
         # Default sample student
         default_student = StudentProfile(
             student_id="2023001",
-            name="Zeyad",
+            name="Ammar",
             passed_courses=["MA112", "BC111", "MA113", "HU111", "MA114", "MA115", "MA116"],
             cgpa=3.40,
             completed_semesters=1,
